@@ -1,0 +1,6 @@
+bin/
+core
+core.*
+*.o
+*.tmp
+/tmp/recwave_tickets.bin
